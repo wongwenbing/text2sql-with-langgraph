@@ -1,0 +1,4 @@
+.env
+.git/ 
+.gitattributes
+__pycache__/
